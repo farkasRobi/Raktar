@@ -1,0 +1,29 @@
+﻿<Window x:Class="Raktar.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Raktar"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <TextBlock Text="Terméknév:"></TextBlock>
+            <TextBox x:Name="TermekNev" Margin="0,0,0,10"/>
+            <TextBlock Text="Egységár"></TextBlock>
+            <TextBox x:Name="EgysegAr" Margin="0,0,0,10"/>
+            <TextBlock Text="Darabszám"></TextBlock>
+            <TextBox x:Name="DarabSzam" Margin="0,0,0,10"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Hozzáadás" Width="100" Margin="10,0,0,0" Click="HozzaAd_Click"/>
+                <Button Content="Törlés" Width="100" Margin="10,0,0,0" Click="Torles_Click"/>
+                <Button Content="Mentés" Width="100" Margin="10,0,0,0" Click="Mentes_Click"/>
+                <Button Content="Betöltés" Width="100" Margin="10,0,0,0" Click="Betoltes_Click"/>
+            </StackPanel>
+            <TextBlock Text="Összes darab:" Margin="0,10,0,0"/>
+            <Label x:Name="OsszesDarab" Content="0"></Label>
+            <TextBlock Text="KészletLista:" Margin="0,10,0,0"/>
+            <ListBox x:Name="keszletLista" Height="120"/>
+        </StackPanel>
+    </Grid>
+</Window>
